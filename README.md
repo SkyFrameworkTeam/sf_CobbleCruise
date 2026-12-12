@@ -103,3 +103,10 @@ Loom remapee los metadatos Kotlin de Cobblemon y `runClient` funcione.
 - Para despegar sigue haciendo falta el doble salto de Cobblemon.
 - En NeoForge se ha comprobado el arranque y el registro de la tecla, pero no la prueba montado. El código es el mismo
   common, sobre clases vanilla.
+
+## Links
+
+- Issues and suggestions: https://github.com/SkyFrameworkTeam/SkyFrameworkMods-Issues/issues
+- Discord: TODO(Javi): add the SkyFramework Discord invite.
+- How this mod was made (AI assistance): [AI_DISCLOSURE.md](AI_DISCLOSURE.md)
+- Design notes: [DESIGN.md](DESIGN.md)
