@@ -1,0 +1,9 @@
+{
+  "key.categories.sf_cobblecruise": "CobbleCruise",
+  "key.sf_cobblecruise.toggle": "Piloto automático (montura)",
+  "sf_cobblecruise.message.on": "Piloto automático: activado",
+  "sf_cobblecruise.message.off": "Piloto automático: desactivado",
+  "sf_cobblecruise.message.off.dismounted": "Piloto automático desactivado (te has bajado)",
+  "sf_cobblecruise.message.off.dimension": "Piloto automático desactivado (cambio de dimensión)",
+  "sf_cobblecruise.message.not_riding": "Solo funciona montando un Pokémon como conductor"
+}

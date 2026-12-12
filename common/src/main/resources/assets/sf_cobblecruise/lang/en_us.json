@@ -1,0 +1,9 @@
+{
+  "key.categories.sf_cobblecruise": "CobbleCruise",
+  "key.sf_cobblecruise.toggle": "Autopilot (riding)",
+  "sf_cobblecruise.message.on": "Autopilot: on",
+  "sf_cobblecruise.message.off": "Autopilot: off",
+  "sf_cobblecruise.message.off.dismounted": "Autopilot off (dismounted)",
+  "sf_cobblecruise.message.off.dimension": "Autopilot off (changed dimension)",
+  "sf_cobblecruise.message.not_riding": "Only works while riding a Pokémon as the driver"
+}
