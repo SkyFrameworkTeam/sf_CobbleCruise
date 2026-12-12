@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "sf_cobblecruise"
+version = "${version}"
+displayName = "CobbleCruise"
+authors = "Javi"
+logoFile = "assets/sf_cobblecruise/icon.png"
+description = '''Cruise control for Cobblemon rides: keep your Pokémon moving forward without holding W.'''
+
+[[mixins]]
+config = "sf_cobblecruise.mixins.json"
+
+[[dependencies.sf_cobblecruise]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.sf_cobblecruise]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.sf_cobblecruise]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.7.3,)"
+ordering = "AFTER"
+side = "CLIENT"

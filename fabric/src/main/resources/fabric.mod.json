@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sf_cobblecruise",
+  "version": "${version}",
+  "name": "CobbleCruise",
+  "description": "Cruise control for Cobblemon rides: keep your Pokémon moving forward without holding W.",
+  "authors": ["Javi"],
+  "license": "MIT",
+  "icon": "assets/sf_cobblecruise/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.javi.cobblecruise.fabric.CobbleCruiseFabric"]
+  },
+  "mixins": ["sf_cobblecruise.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cobblemon": ">=1.7.3"
+  }
+}
